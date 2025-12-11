@@ -79,7 +79,7 @@ python-apt==2.4.0+ubuntu4
 python-debian==0.1.43+ubuntu1.1
 python-dotenv==1.0.1
 python-gnupg==0.4.8
-python-jose==3.3.0
+python-jose==3.4.0
 python-multipart==0.0.20
 python-xlib==0.29
 pytz==2025.1
